@@ -66,11 +66,6 @@ src/
 └── App.js          # Main app with routes
 ```
 
-## Contact
-
-- **Email:** [samholtz1205@gmail.com](mailto:samholtz1205@gmail.com)
-- **GitHub:** [https://github.com/sam-holtz](https://github.com/sam-holtz)
-
 ## License
 
 MIT
