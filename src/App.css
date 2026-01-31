@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&display=swap');
+
+:root {
+    --thumb-color: #fb2e86;
+    --track-color: #f1f5f9;
+    --scrollbar-width: 8px;
+    --scrollbar-radius: 4px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.fnt {
+    font-family: "Outfit", system-ui, sans-serif;
+}
+
+.scrollrec::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+}
+
+.scrollrec::-webkit-scrollbar-track {
+    background: var(--track-color);
+    border-radius: var(--scrollbar-radius);
+}
+
+.scrollrec::-webkit-scrollbar-thumb {
+    background: var(--thumb-color);
+    border-radius: var(--scrollbar-radius);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+    .scrollrec {
+        scrollbar-color: var(--thumb-color) var(--track-color);
+    }
+}
+
